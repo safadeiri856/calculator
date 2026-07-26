@@ -39,6 +39,6 @@ function evaluate(){
         displayArea.textContent = calculation
     }catch(error){
         displayArea.textContent = "Invalid Operation";
-        console.error(error);
+        console.error(error);;
     }
 }
